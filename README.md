@@ -5,8 +5,7 @@
 Currently a **Senior Software Engineer @ Valiantys**  
 Building TypeScript-based enterprise automation tooling.
 
-On my own time, I built **Asymmetry** — a multi-strategy AI trading analysis platform — solo, from scratch.
-
+On my own time, I built **Asymmetry** — a multi-strategy AI trading analysis platform and Gideon a harness for the way how I want to use personal computers.
 ---
 
 ## 🚀 What I'm Building
